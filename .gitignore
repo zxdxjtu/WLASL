@@ -1,0 +1,53 @@
+# 忽略整个start_kit文件夹
+start_kit/
+
+# 忽略整个data文件夹
+data/
+
+*/__pycache__
+__pycache__/
+code/I3D/archived/
+*.pt
+*.pyc
+
+*.zip
+
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node.js 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+
+# Python 环境
+venv/
+env/
+.env
+
+# 日志文件
+*.log
+backend/server.log
+backend/frontend.log
+
+# 视频录制文件
+backend/recorded_segments/
+backend/logs/
+
+# 测试和临时文件
+test_*.py
+temp/
+tmp/

@@ -1,0 +1,43 @@
+{
+  "timestamp": "2025-07-31 23:41:00",
+  "system_info": {
+    "python_version": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+    "platform": "darwin",
+    "project_root": "/Users/a1/Desktop/repo/WLASL"
+  },
+  "test_results": {
+    "summary": {
+      "passed": 1,
+      "failed": 5,
+      "total": 6,
+      "success_rate": 16.666666666666664
+    },
+    "details": {
+      "server_health": {
+        "status": "passed",
+        "model_loaded": true,
+        "device": "cpu"
+      },
+      "websocket_connection": {
+        "status": "failed",
+        "error": "server rejected WebSocket connection: HTTP 403"
+      },
+      "frame_processing": {
+        "status": "failed",
+        "error": "server rejected WebSocket connection: HTTP 403"
+      },
+      "session_reset": {
+        "status": "failed",
+        "error": "server rejected WebSocket connection: HTTP 403"
+      },
+      "heartbeat": {
+        "status": "failed",
+        "error": "server rejected WebSocket connection: HTTP 403"
+      },
+      "performance_stats": {
+        "status": "failed",
+        "error": "HTTP 404"
+      }
+    }
+  }
+}
